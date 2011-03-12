@@ -15,7 +15,7 @@ NOTE: Right now, you can't spawn slimes riding other mobs or vice versa.
 * while looking at a mob spawner.
 * Right click a mob spawner for the same effect as /mspawn check
 
-Mob List:
+# Mob List:
 
 * -Chicken
 * -Cow
