@@ -1,11 +1,10 @@
+# How to use SpawnMob
 /spawnmob kill <all || animals || monsters>
-
 /spawnmob <mob name>[:<slime size> || ;<mob that is riding>] [amount of mobs]
 
 This syntax is probably confusing, so I'll give some examples:
 
 - /spawnmob Chicken;Giant 5 will spawn a giant riding a chicken
-
 - /spawnmob Slime:5 will spawn five huge slimes
 
 NOTE: Right now, you can't spawn slimes riding other mobs or vice versa.
@@ -17,6 +16,7 @@ NOTE: Right now, you can't spawn slimes riding other mobs or vice versa.
 * Right click a mob spawner for the same effect as /mspawn check
 
 Mob List:
+
 * -Chicken
 * -Cow
 * -Creeper
