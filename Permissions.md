@@ -5,7 +5,7 @@
 * /mspawn delay - spawnmob.mspawn.delay
 * /mspawn check - spawnmob.mspawn.check
 
-# Examples-
+## Examples-
 * spawnmob.spawnmob.neutral
 * spawnmob.mspawn.pig
 * spawnmob.mspawn.squid
