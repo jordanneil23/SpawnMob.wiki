@@ -1,5 +1,6 @@
 # How to use SpawnMob
-/spawnmob kill <all || animals || monsters>
+
+/spawnmob kill <mob name || all || animals || monsters>
 /spawnmob <mob name>[:<slime size> || ;<mob that is riding>] [amount of mobs]
 
 This syntax is probably confusing, so I'll give some examples:
@@ -21,13 +22,14 @@ NOTE: Right now, you can't spawn slimes riding other mobs or vice versa.
 * -Cow
 * -Creeper
 * -Ghast
-* -Giant (not in /mspawn)
-* -Monster (not in /mspawn)
+* -Giant
+* -Monster
 * -Pig
--PigZombie
+* -PigZombie
 * -Sheep
 * -Skeleton
 * -Slime
 * -Spider
 * -Squid
+* -Wolf
 * -Zombie
