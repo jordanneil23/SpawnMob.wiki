@@ -1,7 +1,8 @@
 # How to use SpawnMob
 
-/spawnmob kill <mob name || all || animals || monsters>
-/spawnmob <mob name>[:<slime size> || ;<mob that is riding>] [amount of mobs]
+`/spawnmob kill <mob name || all || animals || monsters>`
+
+`/spawnmob <mob name>[:<slime size> || ;<mob that is riding>] [amount of mobs]`
 
 This syntax is probably confusing, so I'll give some examples:
 
