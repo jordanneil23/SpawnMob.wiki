@@ -1,9 +1,10 @@
 # Permissions
 * spawnmob.mspawn.<mob type>
 * spawnmob.spawnmob.<mob type || mob category (friendly || neutral || enemy)>
-* /spawnmob kill - spawnmob.kill
+* /spawnmob kill - spawnmob.kill.<animal name || all || animals || monsters>
 * /mspawn delay - spawnmob.mspawn.delay
 * /mspawn check - spawnmob.mspawn.check
+* /spawnmob wolf tamed - spawnmob.wolf.tamed (In 1.9.1)
 
 ## Examples-
 * spawnmob.spawnmob.neutral
