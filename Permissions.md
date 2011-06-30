@@ -1,6 +1,7 @@
 # Permissions
 * spawnmob.mspawn.<mob type>
 * spawnmob.spawnmob.<mob type || mob category (friendly || neutral || enemy)>
+* /spawnmob kit - spawnmob.kits
 * /spawnmob kill - spawnmob.kill.<animal name || all || animals || monsters>
 * /mspawn delay - spawnmob.mspawn.delay
 * /mspawn check - spawnmob.mspawn.check
