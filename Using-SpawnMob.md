@@ -1,4 +1,5 @@
 # How to use SpawnMob
+`/spawnmob kit <list - kitname>
 
 `/spawnmob kill <mob name || all || animals || monsters>`
 
