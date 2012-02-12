@@ -21,18 +21,29 @@ NOTE: Right now, you can't spawn slimes riding other mobs or vice versa.
 
 # Mob List:
 
-* -Chicken
-* -Cow
-* -Creeper
-* -Ghast
-* -Giant
-* -Monster
-* -Pig
-* -PigZombie
-* -Sheep
-* -Skeleton
-* -Slime
-* -Spider
-* -Squid
-* -Wolf
-* -Zombie
+* Blaze
+* CaveSpider
+* Chicken
+* Cow
+* Creeper
+* EnderDragon
+* EnderMan
+* Ghast
+* Giant
+* MagmaCube
+* MushroomCow
+* Mooshroom
+* Monster
+* Pig
+* PigZombie
+* Sheep
+* SilverFish
+* Skeleton
+* Slime
+* SnowMan
+* Spider
+* Squid
+* Villager
+* NPC
+* Wolf
+* Zombie
