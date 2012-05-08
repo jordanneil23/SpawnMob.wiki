@@ -7,7 +7,7 @@
 * Support for The old permissions
 * Support for SuperPerms
 * Advanced mob spawning
-* Mob kits - Video [Here](http://www.youtube.com/watch?v=tpdiGRLLhBE)
+* Mob kits - Wiki page: [https://github.com/jordanneil23/SpawnMob/wiki/Mob-Kits](https://github.com/jordanneil23/SpawnMob/wiki/Mob-Kits)
 
 `/spawnmob kit`
 
@@ -49,6 +49,8 @@
 * /spawnmob kit <kitname> (amount) - Spawn a specified list of mobs at once
 
 `/spawnmob kit default - should spawn the default mob kit.`
+
+Mob kits get there own page - [https://github.com/jordanneil23/SpawnMob/wiki/Mob-Kits](https://github.com/jordanneil23/SpawnMob/wiki/Mob-Kits)
 
 ## Mob Killing
 
