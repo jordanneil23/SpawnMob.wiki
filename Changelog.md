@@ -1,11 +1,15 @@
 # Current Version
-### V2.3
-* For MC 1.2.5
-* Added Ocelots.
-* /sm wolf tamed and /sm ocelot tamed do not work...
-* MAY BE OTHER BUGS... I am in the process of re-coding the whole plugin...
+### V3.0
+* Almost totally re-coded.
+* Virtually no bugs, the ocelot bugs are Bukkit bugs not this plugins.
+* Added new configuration (YAML)
 
 # Old Versions
+> V2.3
+> For MC 1.2.5
+> Added Ocelots.
+> /sm wolf tamed and /sm ocelot tamed do not work...
+> MAY BE OTHER BUGS... I am in the process of re-coding the whole plugin...
 > V2.1.0
 > For Minecraft 1.1
 > New /sm kill (/sm kill (all-animals-monsters) radius)
