@@ -2,9 +2,12 @@
 * spawnmob.* -  Access to EVERYTHING
 * spawnmob.<mobname> - Access to spawning the specified <mobname>
 * spawnmob.allmobs - Access to spawning all mobs but not all commands
+* spawnmob.other - Ability to spawn mobs on other players
 * spawnmob.wolf.tamed - Access to spawning tamed wolves
 * spawnmob.creeper.electric - Access to spawning electric creepers
-* spawnmob.sheep.colors - Access to spawning colored sheep
+* spawnmob.ocelot.tamed
+* spawnmob.sheep.colored - Access to spawning colored sheep
+* spawnmob.villager.professions
 * spawnmob.baby.<animal> - Access to baby spawning
 * spawnmob.spawnonothers - Access to spawning mobs on other players
 * spawnmob.kits - Access to /spawnmob kit list
