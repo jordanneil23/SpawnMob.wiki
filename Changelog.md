@@ -3,6 +3,8 @@
 * Almost totally re-coded.
 * Virtually no bugs, the ocelot bugs are Bukkit bugs not this plugins.
 * Added new configuration (YAML)
+* Added ability to spawn different types of Villagers. (For a list see the Mob List page here: [Click](https://github.com/jordanneil23/SpawnMob/wiki/Mob-List) 
+* Added IronGolems, I forgot them in the 2.3 update
 
 # Old Versions
 > V2.3
