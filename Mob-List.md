@@ -1,5 +1,4 @@
 # Mob List:
-
 * Blaze
 * CaveSpider
 * Chicken
@@ -36,3 +35,10 @@ These are the mobs that can be used with the /spawnmob baby command
 * Pig
 * Sheep
 * Villager
+
+## Villager Professions (AKA Types)
+* Blacksmith
+* Butcher
+* Farmer
+* Librarian
+* Priest
