@@ -44,7 +44,7 @@
 * /spawnmob ocelot tamed - Spawn tamed ocelots
 * /spawnmob creeper electric - Spawn electrocuted creepers
 * /spawnmob sheep color - Spawn a colored sheep. (Change 'color' to a color.)
-
+* /spawnmob villager <profession> - Spawn a villager with a profession. [[Professions](https://github.com/jordanneil23/SpawnMob/wiki/Mob-List)]
 ## Mob Kits
 * /spawnmob kit <kitname> (amount) - Spawn a specified list of mobs at once
 
