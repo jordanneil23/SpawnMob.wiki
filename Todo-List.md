@@ -3,6 +3,7 @@
 * More control over the spawn limit
 * Better user interface (More user friendly)
 * Put friendly back in!
+* Ability to place a sign and make it spawn a mob like a mobspawner does.
 
 # Done
 * If it's down here it's in the plugin.
