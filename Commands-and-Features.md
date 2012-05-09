@@ -37,8 +37,8 @@
 `You can only spawn baby animals. Ex: Pig, sheep, chicken etc.`
 
 * /spawnmob <baby> <mob> player - Spawn a mob on a players location
-* /spawnmob <baby> <mob> mob;player - spawn a mob and make it ride a player !MAY BE REMOVED!
-* /spawnmob <baby> <mob> player;mob - spawn a mob and make a player ride the mob !MAY BE REMOVED!
+* /spawnmob <baby> <mob> mob;player - spawn a mob and make it ride a player. REMOVED IN 3.0, WILL BE RE ADDED
+* /spawnmob <baby> <mob> player;mob - spawn a mob and make a player ride the mob. REMOVED IN 3.0, WILL BE RE ADDED
 * /spawnmob wolf tamed - Spawn tamed wolves
 * /spawnmob wolf mad - Spawn mad wolves
 * /spawnmob ocelot tamed - Spawn tamed ocelots
