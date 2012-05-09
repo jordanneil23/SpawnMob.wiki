@@ -6,6 +6,8 @@
 * Added ability to spawn different types of Villagers. Command: `/spawnmob villager <Profession>` (For a list see the Mob List page here: [Click](https://github.com/jordanneil23/SpawnMob/wiki/Mob-List) 
 * Added IronGolems, I forgot them in the 2.3 update
 * Removed the ability to make players ride mobs and make mobs ride players, this is only temporary.
+* Changed spawnmob.sheep.colors to spawnmob.sheep.colored
+* Added spawnmob.other - Ability to spawn mobs on other players
 
 # Old Versions
 > V2.3
