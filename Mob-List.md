@@ -1,4 +1,5 @@
 # Mob List:
+* Bat
 * Blaze
 * CaveSpider
 * Chicken
@@ -23,6 +24,8 @@
 * Spider
 * Squid
 * Villager
+* Witch
+* Wither
 * Wolf
 * Zombie
 
