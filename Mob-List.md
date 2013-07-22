@@ -9,10 +9,10 @@
 * EnderMan
 * Ghast
 * Giant
+* Horse
 * IronGolem
 * MagmaCube
 * Mooshroom
-* Monster
 * Ocelot (Alias - Cat)
 * Pig
 * PigZombie
